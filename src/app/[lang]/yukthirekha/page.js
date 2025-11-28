@@ -1,6 +1,7 @@
 import { getDictionary } from '@/lib/get-dictionary';
 import { BookOpen, Download, User, ArrowRight } from 'lucide-react';
 import Image from 'next/image';
+import PdfViewer from '@/components/PdfViewer'; // Adjusted import path based on common Next.js structure
 
 export const metadata = {
   title: 'Yukthirekha Magazine | KYS',
@@ -67,13 +68,22 @@ export default async function YukthirekhaPage({ params }) {
                 <button className="bg-brand-red hover:bg-red-700 text-white px-8 py-4 rounded-lg font-bold flex items-center justify-center gap-2 transition-all shadow-lg shadow-red-200">
                   {dict.yukthirekha.subscribe_btn} <ArrowRight size={20} />
                 </button>
-                <button className="border border-slate-300 hover:border-brand-red hover:text-brand-red text-slate-700 px-8 py-4 rounded-lg font-bold transition-all flex items-center justify-center gap-2">
+                {/* <button className="border border-slate-300 hover:border-brand-red hover:text-brand-red text-slate-700 px-8 py-4 rounded-lg font-bold transition-all flex items-center justify-center gap-2">
                   <Download size={20} />
                   {dict.yukthirekha.read_btn}
-                </button>
+                </button> */}
               </div>
             </div>
           </div>
+        </div>
+
+
+        {/* PDF VIEWER SECTION */}
+        <div className="mb-20" id="read-online">
+          <h3 className="text-2xl font-bold text-brand-dark mb-8 border-l-4 border-brand-red pl-4">
+            Read Online
+          </h3>
+          {/* <PdfViewer url="/assets/yukthi/pdf/nov2025.pdf" /> */}
         </div>
 
         {/* ARCHIVES / RECENT ISSUES */}
@@ -104,6 +114,7 @@ export default async function YukthirekhaPage({ params }) {
         </div>
 
       </div>
+
     </div>
   );
 }

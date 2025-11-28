@@ -5,13 +5,13 @@ import { Facebook, Twitter, Instagram, Youtube, Mail, Phone, MapPin } from 'luci
 export default function Footer({ dict, lang }) {
     return (
         <footer className="relative bg-brand-dark text-slate-300 py-16 overflow-hidden">
-            <div className="absolute inset-0 z-0 opacity-80 pointer-events-none">
-                <Image
-                    src="/images/footer-bg.png"
+            <div className="absolute inset-0 z-0">
+    	  <Image
+                    src="/assets/images/footer-background.jpg"
                     alt="Footer Background"
                     fill
-                    className="object-cover"
-                    priority
+                    className="object-cover opacity-60"
+                    priority={false}
                 />
             </div>
             <div className="absolute inset-0 z-0 bg-gradient-to-t from-brand-dark/90 via-brand-dark/40 to-transparent pointer-events-none" />
