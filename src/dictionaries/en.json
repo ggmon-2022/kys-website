@@ -1,0 +1,858 @@
+{
+  "history_of_kys": {
+    "title": "Historical Paths (Charithravazhikal)",
+    "philosophical_background": {
+      "context": "Indian philosophy is historically rich in atheism and materialism.",
+      "materialist_schools": [
+        "Samkhya",
+        "Yoga",
+        "Mimamsa",
+        "Buddhism",
+        "Jainism",
+        "Lokayata"
+      ],
+      "suppression": "Brahminical religion and feudal monarchies suppressed materialism and burnt texts, but schools like Charvaka survived and fueled the Renaissance.",
+      "social_conditions": "Caste, racial, and religious oppression based on Vedas and Puranas led to untouchability, slavery, and discrimination under 'Arsha culture'."
+    },
+    "renaissance_in_kerala": {
+      "context": "Struggles against theocracy and for basic human rights (clothing, education, marriage).",
+      "key_events": [
+        {
+          "year": "1822-1859",
+          "event": "Channar Revolt (Melshila Samaram)",
+          "description": "Struggle for Nadar women's right to cover their breasts.",
+          "image": "/assets/history/channar_revolt.jpg"
+        },
+        {
+          "year": "Late 19th Century",
+          "event": "Arattupuzha Velayudha Panicker's Struggle",
+          "description": " fought for Ezhava women's rights to cover breasts and wear nose rings.",
+          "image": "/assets/history/arattupuzha.jpg"
+        },
+        {
+          "year": "1898",
+          "event": "Public Road Entry",
+          "leader": "Ayyankali",
+          "image": "/assets/history/ayyankali_road.jpg"
+        },
+        {
+          "year": "1907",
+          "event": "Agricultural Revolt for Education",
+          "leader": "Ayyankali",
+          "image": "/assets/history/ayyankali_edu.jpg"
+        },
+        {
+          "year": "1915",
+          "event": "Kallumala Samaram",
+          "leader": "Ayyankali",
+          "image": "/assets/history/kallumala.jpg"
+        }
+      ],
+      "key_leaders": [
+        {
+          "name": "Ayyankali",
+          "image": "/assets/rennisanseleaders/ayakalli.jpeg",
+          "description": "Champion of the oppressed, fought for the right to walk on public roads and education for Dalits."
+        },
+        {
+          "name": "V.T. Bhattathiripad",
+          "image": "/assets/rennisanseleaders/Vt-bhattathiri.jpg",
+          "description": "Social reformer who fought against casteism and conservatism within the Nambudiri community."
+        },
+        {
+          "name": "Pandit Karuppan",
+          "image": "/assets/rennisanseleaders/pandit-karuppan.jpg",
+          "description": "Poet and social reformer, known as the 'Lincoln of Kerala' for his work among the Dheevara community."
+        },
+        {
+          "name": "Poykayil Kumaraguru",
+          "image": "/assets/rennisanseleaders/pokiyalkumaraguru.jpeg",
+          "description": "Dalit activist, poet and founder of Prathyaksha Raksha Daiva Sabha (PRDS)."
+        },
+        {
+          "name": "Daivathan",
+          "image": "/assets/rennisanseleaders/kurumbandaivathan.jpeg",
+          "description": "Social reformer and leader of the Pulaya community."
+        },
+        {
+          "name": "Vaikunta Swami",
+          "image": "/assets/rennisanseleaders/vaikuntaswami.jpg",
+          "description": "The first social reformer of Kerala, fought against caste discrimination."
+        },
+        {
+          "name": "Thaikkad Ayya",
+          "image": "/assets/rennisanseleaders/Ayyaswamy.png",
+          "description": "Yogi and social reformer, guru of Narayana Guru and Chattampi Swamikal."
+        },
+        {
+          "name": "Narayana Guru (SNDP)",
+          "image": "/assets/rennisanseleaders/narayanaguru.jpg",
+          "description": "Spiritual leader and social reformer who led a reform movement against caste injustice."
+        },
+        {
+          "name": "Dr. Palpu",
+          "image": "/assets/rennisanseleaders/dr-palpu.1737744872.webp",
+          "description": "Bacteriologist and social revolutionary, the driving force behind the Ezhava Memorial."
+        },
+        {
+          "name": "Kumaranasan",
+          "image": "/assets/rennisanseleaders/kumaranashan.jpg",
+          "description": "Mahakavi (Great Poet) and disciple of Narayana Guru, used poetry for social change."
+        },
+        {
+          "name": "Brahmananda Sivayogi",
+          "image": "/assets/rennisanseleaders/bharamanadswami.jpg",
+          "description": "Rationalist and social reformer, founded the Ananda Maha Sabha."
+        },
+        {
+          "name": "Vagbhatananda",
+          "image": "/assets/rennisanseleaders/Vagbadananda.png",
+          "description": "Social reformer who founded the Atmavidya Sangham, fought against caste and idol worship."
+        },
+        {
+          "name": "Mithavadi Krishnan",
+          "image": "/assets/rennisanseleaders/midavadhikrishnan.jpg",
+          "description": "Journalist and social reformer, editor of 'Mithavadi' magazine."
+        }
+      ]
+    },
+    "rationalist_movement_origins": {
+      "foundation_date": "May 29, 1917",
+      "founder": "K. Ayyappan (Sahodaran Ayyappan)",
+      "founder_image": "/assets/history/sahodaran_ayyappan.jpg",
+      "organization": "Sahodara Sangham (Brotherhood Association)",
+      "location": "Cherai, near Ernakulam",
+      "key_event": "Mishrabhojanam (Inter-dining)",
+      "event_image": "/assets/history/mishrabhojanam.jpg",
+      "significance": "Widely accepted as the start of the rationalist movement in Kerala and believed to be the first rationalist organization in India.",
+      "motto_evolution": {
+        "original_guru_slogan": "One Caste, One Religion, One God for Man",
+        "ayyappan_revision": "No Caste, No Religion, No God for Man; We want Dharma as appropriate."
+      }
+    },
+    "media": {
+      "publication": "Yukthivadi (Magazine)",
+      "image": "/assets/yukthi/old.jpeg",
+      "start_year": "1929",
+      "editors": [
+        "M.C. Joseph",
+        "Sahodaran Ayyappan",
+        "Rama Varma Thampan",
+        "C.V. Kunhiraman",
+        "C. Krishnan"
+      ],
+      "impact": "Played a major role in shaping Malayali consciousness over 6 decades."
+    },
+    "luminaries": {
+      "intellectual_cultural_sphere": [
+        "Kesari Balakrishna Pillai",
+        "Kuttipuzha Krishnapillai",
+        "Dr. P.P. Antony",
+        "P. Krishna Pillai",
+        "K. Damodaran",
+        "Keshavadev",
+        "Ponkunnam Varkey",
+        "Panampilli Govinda Menon",
+        "Mathai Manjooran",
+        "Pavanan",
+        "Edamaruku"
+      ],
+      "rationalist_sphere": [
+        "Dr. A.T. Kovoor",
+        "M.C. Joseph",
+        "Unni Kakkanad",
+        "M.B.K.",
+        "M. Prabha",
+        "Premanand",
+        "V.K. Pavithran",
+        "Ettumanoor Gopalan"
+      ]
+    }
+  },
+  "nav": {
+    "title_main": "KERALA YUKTHIVADI",
+    "title_sub": "SANGHAM",
+    "donate": "Donate",
+    "menu": {
+      "home": "Home",
+      "organization": "Organization",
+      "districts": "Districts",
+      "leadership": "Leadership",
+      "history": "History",
+      "resources": "Resources",
+      "magazine": "Yukthirekha",
+      "martyrs": "Martyrs",
+      "objectives": "Objectives"
+    }
+  },
+  "objectives": {
+    "title": "Objectives",
+    "subtitle": "Uddeshya Lakshyangal",
+    "list": [
+      {
+        "id": 1,
+        "description": "Work to implement Article 51 A(h) of the Indian Constitution (Fundamental Duties of the citizen)."
+      },
+      {
+        "id": 2,
+        "description": "Maintain and foster a rationalist attitude that seeks to find reality through a scientific perspective in all matters concerning the universe."
+      },
+      {
+        "id": 3,
+        "description": "Work to bring human and cultural values, formulated through rational thought, to the attention of the people and strive for their realization."
+      },
+      {
+        "id": 4,
+        "description": "Foster rational humanism and a spirit of inquiry and reform."
+      },
+      {
+        "id": 5,
+        "description": "Take adequate measures to establish an educational system that incorporates a scientific perspective suitable for secularism, where ideals such as liberty, equality, and fraternity influence character formation."
+      },
+      {
+        "id": 6,
+        "description": "Work for the educational, social, and health development of women and children."
+      },
+      {
+        "id": 7,
+        "description": "Propagate the concept of Universal Citizenship transcending religion, caste, race, color, language, region, nation, wealth, etc."
+      },
+      {
+        "id": 8,
+        "description": "Work for human welfare against all kinds of superstitions, evil practices, injustices, inequalities, and exploitations."
+      }
+    ]
+  },
+  "martyrs": {
+    "title": "Our Martyrs",
+    "desc": "Remembering those who sacrificed for the cause of rationalism and humanity.",
+    "list": [
+      {
+        "name": "Narendra Dabholkar",
+        "image": "/assets/martyr/dabholkar.png",
+        "desc": "Anti-superstition activist and social reformer from Maharashtra. Founder of Maharashtra Andhashraddha Nirmoolan Samiti (MANS). Assassinated in 2013."
+      },
+      {
+        "name": "Govind Pansare",
+        "image": "/assets/martyr/govind.png",
+        "desc": "Leftist thinker, writer, and social activist. Fought strongly against cultural fascism. Assassinated in 2015."
+      },
+      {
+        "name": "M.M. Kalburgi",
+        "image": "/assets/martyr/kalburgi.png",
+        "desc": "Renowned Kannada scholar, researcher, and rationalist. Opposed idol worship and superstition. Assassinated in 2015."
+      },
+      {
+        "name": "H. Farook",
+        "image": "/assets/martyr/farook.png",
+        "desc": "Dravidar Viduthalai Kazhagam (DVK) member and rationalist activist in Coimbatore. Killed in March 2017 for propagating rationalism and anti-religious posts."
+      },
+      {
+        "name": "Gauri Lankesh",
+        "image": "/assets/martyr/gauricl.png",
+        "desc": "Journalist and activist. Took a strong stand against communalism and the caste system. Assassinated in Bengaluru in 2017."
+      }
+    ],
+    "condemnation": {
+      "title": "Condemnation of Violence",
+      "text": "We strongly condemn the brutal assassinations of rationalists and thinkers. These acts of violence are attacks on free speech, scientific temper, and humanity itself. We pledge to continue their fight against superstition and bigotry."
+    }
+  },
+  "hero": {
+    "tag": "Upcoming Major Event",
+    "title_main": "State Summit 2025",
+    "desc": "\"Scientific Temper in a Post-Truth World\"\nThe largest gathering of rationalists and humanists in Kerala.",
+    "register": "Register Now",
+    "schedule": "View Schedule",
+    "days": "Days",
+    "hours": "Hours",
+    "minutes": "Mins",
+    "seconds": "Secs",
+    "targetDate": "2026-01-09T09:00:00",
+    "date": "2026 Jan 9, 10, 11",
+    "location": "Kollam Sopanam Auditorium",
+    "logo": "/assets/summitlogo.png"
+  },
+  "districts": {
+    "title": "District Committees",
+    "subtitle": "Connect with KYS active groups across Kerala",
+    "contact_btn": "Contact Secretary",
+    "active_badge": "Active Unit",
+    "list": [
+      "Thiruvananthapuram",
+      "Kollam",
+      "Pathanamthitta",
+      "Alappuzha",
+      "Kottayam",
+      "Idukki",
+      "Ernakulam",
+      "Thrissur",
+      "Palakkad",
+      "Malappuram",
+      "Kozhikode",
+      "Wayanad",
+      "Kannur",
+      "Kasaragod"
+    ]
+  },
+  "yukthirekha": {
+    "title": "Yukthirekha Magazine",
+    "cover_image": "/assets/yukthi/f202511.jpg",
+    "subtitle": "The Voice of Reason and Humanism",
+    "desc": "Yukthirekha is the official monthly publication of Kerala Yukthivadi Sangham.",
+    "latest_issue": "Latest Issue: Nov 2025",
+    "read_btn": "Read Online",
+    "subscribe_btn": "Subscribe Now",
+    "editor": "Editor: T.K. Manoj",
+    "archives_title": "Recent Issues",
+    "issues": [
+      {
+        "title": "Issue 4",
+        "date": "Oct 2025",
+        "cover_image": "/assets/yukthi/f202510.jpg"
+      },
+      {
+        "title": "Issue 3",
+        "date": "Sep 2025",
+        "cover_image": "/assets/yukthi/f202509.jpg"
+      },
+      {
+        "title": "Issue 2",
+        "date": "August 2025",
+        "cover_image": "/assets/yukthi/f202508.jpg"
+      },
+      {
+        "title": "Issue 1",
+        "date": "July 2025",
+        "cover_image": "/assets/yukthi/f202507.jpg"
+      }
+    ]
+  },
+  "welcome": {
+    "tag": "Welcome",
+    "title": "34th State Conference",
+    "p1": "Dear friends,",
+    "p2": "Kerala Yukthivadi Sangham is a cultural movement that has made significant contributions to fostering progressive scientific temper in the public mind by waging ideological struggles against superstitions, evil practices, and social exploitation. The Sangham works by taking up the responsibility of equipping the general public to strengthen interventions to uphold constitutional values by fostering rational thought and scientific temper.",
+    "p3": "The rationalist movement was started by the Sahodara Sangham formed in 1917. The 34th State Conference of the Kerala Yukthivadi Sangham, which was officially formed in 1967 and registered under law in 1979, is being held in Kollam on January 9, 10, and 11, 2026. A 200-member organizing committee including organizations, individuals, people's representatives, and prominent citizens working in various fields has been formed and is working for the success of the conference.",
+    "p4": "We request the sincere help and cooperation of all well-wishers to make the conference a success.",
+    "committee_title": "Organizing Committee",
+    "committee_sub": "Kerala Yukthivadi Sangham",
+    "summit_details": {
+      "patrons_title": "Patrons",
+      "patrons": [
+        {
+          "name": "P. S. Supal MLA",
+          "role": "Patron"
+        },
+        {
+          "name": "Dr. P. K. Gopan",
+          "role": "District Panchayat President, Patron"
+        }
+      ],
+      "committee_title": "Organizing Committee",
+      "committee": [
+        {
+          "name": "Kureepuzha Sreekumar",
+          "role": "Chairman"
+        },
+        {
+          "name": "Sudhi Sankaran",
+          "role": "General Convener"
+        },
+        {
+          "name": "B. Binukumar",
+          "role": "Treasurer"
+        }
+      ],
+      "contact_title": "For More Information",
+      "contacts": [
+        "9074690516",
+        "9446909743",
+        "9847358298",
+        "9447961947"
+      ]
+    }
+  },
+  "footer": {
+    "about": "Kerala Yukthivadi Sangham is a rationalist organization working towards scientific temper and humanism.",
+    "quick_links": "Quick Links",
+    "contact": "Contact Us",
+    "address": "Pavanan Centre, Elthuruth P O - 680611",
+    "phone": "+91 98473 58298",
+    "email": "contact@kys.org",
+    "copyright": "© 2025 Kerala Yukthivadi Sangham. All rights reserved."
+  },
+  "leadership": {
+    "organization": "Kerala Yukthivadi Sanghom",
+    "committee_term": "2024-2025",
+    "headquarters": "Pavanan Centre, Elthuruth P O - 680611",
+    "office_bearers": [
+      {
+        "role": "President",
+        "name": "Gangan Azhikode",
+        "address": "Aksharam, Puliyathuvalappu, Morazha P.O, Kannur-670331",
+        "phone": "9847188757",
+        "email": "ganganazhicode@gmail.com",
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "role": "Vice-President",
+        "name": "Iringal Krishnan",
+        "address": "Manav, Madappllay College P.O, Kozhikode-673 102",
+        "phone": "9447518170, 9656874262",
+        "email": "iringalkrishnan@gmail.com",
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "role": "Vice-President",
+        "name": "C.S. Elizabeth",
+        "address": "Anweshi Womans Counsilling Centre, Kuthiravattom P.O, Kottooli, Kozhikode-673016",
+        "phone": "9447541413, 9496598230",
+        "email": null,
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "role": "Vice-President",
+        "name": "Adv. Rajagopal Vakathanam",
+        "address": "Vakathanam P.O, Kottayam-686 538",
+        "phone": "9447973962",
+        "email": "atheistvakathanam@gmail.com",
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "role": "General Secretary",
+        "name": "T.K. Sakthidharan",
+        "address": "Nila, Panagadu P.O., Thrissur-680 665",
+        "phone": "9447051545",
+        "email": "tksaktheedharan@gmail.com",
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "role": "Secretary",
+        "name": "Sooranadu Gopan",
+        "address": "Sourayoodh, S.H. Lane, Vyttila, Ernakulam-682019",
+        "phone": "9446366501",
+        "email": "501gopanvyttila@gmail.com",
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "role": "Secretary",
+        "name": "A.K. Ashokkumar",
+        "address": "Ashok Bhavan, Ulikkal P.O, Kannur-670 705",
+        "phone": "0490-2228175, 9446428175",
+        "email": null,
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "role": "Secretary",
+        "name": "M. Santhosh",
+        "address": "Manavam, Mampallikunnam P.O., Chathannur-691572",
+        "phone": "9446909743",
+        "email": "santhoshmanavam@gmail.com",
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "role": "Treasurer",
+        "name": "K. Unnikrishnan",
+        "address": "Kannankai, Cheruvathoor P.O, Kasargod-671 313",
+        "phone": "0467-2263414, 9747069414",
+        "email": "kunnikrishnankannankai@gmail.com",
+        "image": "/assets/placeholders/person.png"
+      }
+    ],
+    "state_committee_title": "State Committee Members",
+    "state_committee_members": [
+      {
+        "name": "K.V. Vidyadharan",
+        "address": "Charvakam, Vadakkumpadu P.O., Cheruvathoor, Kasargod",
+        "phone": "9446072520",
+        "email": "vidyadharanrational@gmail.com",
+        "image": "/assets/placeholders/person.png"
+      }
+    ],
+    "secretariat_title": "Secretariat Members",
+    "secretariat_members": [
+      {
+        "name": "K.V. Ravindran",
+        "address": "Rhythm, Pallikara, Neelaswaram P.O., Kasargod-671 314",
+        "phone": "9495375636",
+        "email": "kvravindranath@gmail.com",
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "T.P. Mani",
+        "address": "Mythri, Kettiparambu, Chevayur, Kzhikode-673 017",
+        "phone": "9846624230",
+        "email": null,
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "K.P. Sabarigireesh",
+        "address": "Kulangarakulam, Thenkurissi, Palakkad-678 671",
+        "phone": "9446064339",
+        "email": "sabariyukthi@gmail.com",
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "Adv. K.N. Anilkumar",
+        "address": "Perumbavoor PO, Ernakulam-695 503",
+        "phone": "9846126080, 0484-2591880",
+        "email": "anilrational@gmail.com",
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "N.K. Dinesh",
+        "address": "Nedumala, Neyyasseri P.O., Thodupuzha, Pin-685 581",
+        "phone": "9446034491",
+        "email": "dineshatheist@gmail.com",
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "A K Narendran",
+        "address": "Aswathi, Eruvetty P.O. Kathiroor, Thalasserry-670 642",
+        "phone": "9495415140",
+        "email": null,
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "K.P. Valsalan",
+        "address": "New Souhruda, Eruvetty P.O., Thalassery, Kannur-670 642",
+        "phone": "0490-2306687, 9446263820",
+        "email": null,
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "PK Prasad",
+        "address": "Kuthirummal house, Kakkara P O, Koombaram, Kannur",
+        "phone": "9497137834, 8848342908",
+        "email": null,
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "T A Joseph",
+        "address": "Thuruthe Parannolil, Velimanam PO, Kannur-670704, Iritty",
+        "phone": null,
+        "email": null,
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "S Abhilash",
+        "address": "Sahodar, Erezha North, Mavelikkara, Alapuzha-690106",
+        "phone": "9495745168, 8848405799",
+        "email": null,
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "M. Mukundakumar",
+        "address": "Rose Villa, Thavinjal P.O., Thalapuzha, Wayanad- 670 644",
+        "phone": "9447596370",
+        "email": null,
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "Sudhi Sankaran",
+        "address": "Njarakkattil, Alappad, Cheriazheekkal P.O., Karungappally, Kollam-690 573",
+        "phone": "9074690516, 9633444770",
+        "email": "sudhisankaran169@gmail.com",
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "V A Sebastian",
+        "address": "Valadithara house, Choottakkadavu, Mananthavadi, Wayanad",
+        "phone": "6282425430, 9747140251",
+        "email": null,
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "P.P Thomas",
+        "address": "Panacheriyil, Meenangadi P.O., Wayanad",
+        "phone": "9400049486",
+        "email": "thomas11162@gmail.com",
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "Bhagavan Das",
+        "address": "Madathodi house, Perinthattiri PO, Koottilangadi, Malappuram-6876507",
+        "phone": "9447676354",
+        "email": null,
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "Bino C Mathew",
+        "address": "Madayil house, Mampoyil, Chengathara P O, Malappuram-679334",
+        "phone": "9847162930",
+        "email": null,
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "Ramakrishnan",
+        "address": "Luminus, Kuzhalmantham, Palakkad-678702",
+        "phone": null,
+        "email": null,
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "Mani Parambettu",
+        "address": "Viswamythri, Kottathara P.O. Agali, Palakkad-678 581",
+        "phone": "9447154131, 9747442426",
+        "email": null,
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "P Anilkumar",
+        "address": "Sayoori, Pandarakadavu, East Yakkara, Kunnathoor medu P O",
+        "phone": null,
+        "email": null,
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "K. Nalini",
+        "address": "Chullikattil, Kaiparambu P O, Thrissur-680 546",
+        "phone": "9947692537",
+        "email": "nalinivelayudhan11@gmail.com",
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "C. Chandrababu",
+        "address": "Avani, Kottepadam KAU PO, Thrissur-680026",
+        "phone": "9446389848",
+        "email": "Cchandrababu59@gmail.com",
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "Anil Parakad",
+        "address": "Kizhakkepurackal, Veluthoor P.O., Thrissur-680 016",
+        "phone": "9447618273",
+        "email": "parakadanil@gmail.com",
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "Adv. K.D. Usha",
+        "address": "Lawyers Tower, Ayyanthole, Thrissur-3",
+        "phone": "9846393553",
+        "email": "ushakdadv@gmail.com",
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "CT Sindhuraj",
+        "address": "Chamaparambil, Chittissery P O, Pudukkad, Thrissur-680301",
+        "phone": null,
+        "email": "Sindhurajct@gmail.com",
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "A O Sasi",
+        "address": null,
+        "phone": null,
+        "email": null,
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "Bino James Joseph",
+        "address": "Vallayil, Market Road, Chingavanam, Kottayam",
+        "phone": "9744235408",
+        "email": null,
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "K Kunjukunju",
+        "address": "Kannekandathil house, Kaippattoor P O, Pathanamthitta-689648",
+        "phone": "9495237753",
+        "email": null,
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "Babyjohn",
+        "address": "Tharayil Vadika, Poozhikkad P O, Pathanamthitta-689515",
+        "phone": "9496951619",
+        "email": null,
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "Saju Velukunnel",
+        "address": "Mantrix Magies, Kumily P.O., Idukki- 685 509",
+        "phone": "9447223925",
+        "email": null,
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "Moothakunnam Aparesh",
+        "address": "Pullarkkatt house, JRRA 45, Maradu P O, Ernakulam-682304",
+        "phone": "8547566491",
+        "email": null,
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "Anil S.",
+        "address": "Puthusseril, Kaithavana, Sanathanapuram P.O, Alappuzha-688 003",
+        "phone": "9746459613, 9400469613",
+        "email": "kysalpy@gmail.com, anilsugathan@yahoo.com",
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "PG Lenin",
+        "address": "Mattathil, Pattanakkad PO",
+        "phone": "9447224610",
+        "email": null,
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "PP Madhu",
+        "address": "Pompozhichira, Cherthala P O, Pin-688524",
+        "phone": "9400617545",
+        "email": null,
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "Mathew V. John",
+        "address": "Vettuvallil, Eravinalloor P.O., Puthuppally, Kottayam-686011",
+        "phone": "9020182338",
+        "email": "mathewvethuvallil@gmail.com",
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "Babu M",
+        "address": "Ernakulath thara, Kothavara P O, Vikkom, Kottayam",
+        "phone": "94446562374, 9846231800",
+        "email": "amsrock@gmail.com",
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "Sethu K. Mangattu",
+        "address": "Salkara J N, NH Road, Adimally P.O., Idukki-685 561",
+        "phone": "9446746791, 9446496991, 04864 222325",
+        "email": "rasethusalkara@gmail.com",
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "Shiji Joseph",
+        "address": "Painadath veedu, Koolani P O, Thodupuzha, Idukki-685586",
+        "phone": "9946936355",
+        "email": "shijiJames@gmail.com",
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "Jayan M V",
+        "address": "Mullasseril, Mukkudil P O, Rajakkad, Idukki-685566",
+        "phone": "9961007194",
+        "email": "Jayanmv1966@gmail.com",
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "Siju Rajakkad",
+        "address": "Thenamkuzhiyil, NR City PO, Rajakkad, Idukki-685566",
+        "phone": "7034303071, 9605681534",
+        "email": "sijurajakkad@gmail.com",
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "Thressia N John",
+        "address": "Sahaya's Therapeutic Counselling Centre, Mulamkandakam, Thrirumullavaram PO., Kollam-691 012",
+        "phone": "8547243223",
+        "email": "tessijohn@gmail.com",
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "K Santhosh kumar",
+        "address": "Chaithanya, Valiyod P O, Kottarakkara, Kollam",
+        "phone": "9497137834",
+        "email": null,
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "Sajith S.",
+        "address": "Kochumarigil, SUM P.O., Korunagapally, Kollam-690 573",
+        "phone": "9995057325",
+        "email": "sajithsankaran@gmail.com",
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "S. Suresh",
+        "address": "Kichoos Bakery, Cherunniyoor P.O., Varkala-695 142",
+        "phone": "9446378896",
+        "email": "Kichoos517@gmail.com",
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "Sukumaran Dhanuvechapuram",
+        "address": "Dharsanam, Dhanuvechapuram P O, Thiruvananthapuram-695503",
+        "phone": "9446967575",
+        "email": "sukumarandhanuvachapuram@gmail.com",
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "U. Kalanathan",
+        "address": "Vallikkunnu P.O, Kadalundi-673 314",
+        "phone": "9447626743",
+        "email": "ukalanathan@gmail.com",
+        "image": "/assets/placeholders/person.png"
+      }
+    ],
+    "invitees_title": "Special Invitees",
+    "special_invitees": [
+      {
+        "name": "CM Elsa",
+        "address": "Manav, Madappally College P.O, Kozhicode, 673102",
+        "phone": "9656874161",
+        "email": "elsamanav@gmail.com",
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "P.E.Sudhakaran",
+        "address": "Puthenvadi, Thottumugam P.O, Aluwaye, 683105",
+        "phone": "9446742036",
+        "email": null,
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "Adv. Jeevesh P.V.",
+        "address": "Pukkattupady, Edathala P.O., Ernakulam-683561",
+        "phone": "9744992209",
+        "email": "advocatepvjeevesh@gmail.com",
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "Kainakari Vikraman",
+        "address": "Sarovaram, Navayikulam PO, Thiruvananthapuram-695603",
+        "phone": "9447655718",
+        "email": null,
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "C Sivanarayana Pilla",
+        "address": "Sivanandanam, Thekkeveed Line, Kattakkada PO",
+        "phone": "9745057125",
+        "email": null,
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "Ravi Balan",
+        "address": "Varuvilkath house, Thallachira, Vithura, Memala P O, Thiruvnanthapuram-695551",
+        "phone": "9495071585, 9349894515",
+        "email": null,
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "P Sasidharan",
+        "address": "Meenakshi Bhavan, Near FCI, Kazhakkoottam, Thiruvananthapuram-695573",
+        "phone": "7736195249",
+        "email": null,
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "A.R. Rajan",
+        "address": "Arackal, PT.R.A-AZ3, Thirunelliyoor Lane, Pallimukku, Poyad",
+        "phone": "9447028820, 8075812776",
+        "email": "rajanarackal@gmail.com",
+        "image": "/assets/placeholders/person.png"
+      },
+      {
+        "name": "Sweety N.G",
+        "address": "Nankonil, Kumbalangi.P.O, Cochi-7",
+        "phone": "9061340412",
+        "email": "sweetyngoerge@gmail.com",
+        "image": "/assets/placeholders/person.png"
+      }
+    ]
+  }
+}
